@@ -19,10 +19,12 @@ const pageTitles = {
     "privacy.partial.html": "Privacy Policy | York Drawing Services",
     "reviews.partial.html": "Customer Reviews | York Drawing Services",
     "tawny.partial.html": "Tawny Project | York Drawing Services",
+    "shopfront.partial.html": "Shop Drawings in York | York Drawing Services",
     "terms.partial.html": "Terms and Conditions | York Drawing Services",
     "blog/index.partial.html": "Architectural Design Blog | York Drawing Services",
     "blog/listed-building-consent.partial.html": "Listed Building Consent Guide | York Drawing Services",
     "blog/planning-permission-for-extensions-in-york.partial.html": "Planning Permission for Extensions in York | York Drawing Services",
+    "blog/retrospective-planning-permission.partial.html": "Retrospective Planning Permission in York: How to Put Things Right | York Drawing Services",
 };
 
 async function processDirectory(dir, relativeDir = "") {
